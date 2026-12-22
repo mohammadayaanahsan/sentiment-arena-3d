@@ -2,7 +2,14 @@
 
 An interactive 3D web app that compares two research papers on the **same task**: sentiment classification of IMDB movie reviews. Type a review, and both models (Kim CNN 2014 and BERT-base 2018) predict its sentiment live. The results appear in a Three.js 3D scene.
 
-![Screenshot](screenshot.png)
+<img width="934" height="432" alt="screenshot-4-live" src="https://github.com/user-attachments/assets/b5fa98a5-def0-4f08-947b-d00076f04851" />
+<img width="932" height="437" alt="screenshot-3-architecture" src="https://github.com/user-attachments/assets/d885c8aa-d50e-4fd4-ad46-44e4da273009" />
+<img width="922" height="424" alt="screenshot-2-benchmarks" src="https://github.com/user-attachments/assets/88226615-cd5c-43eb-af42-cf697d82bf70" />
+<img width="936" height="433" alt="screenshot-1-dataset" src="https://github.com/user-attachments/assets/7bc3f50c-bd6c-4b5b-afd3-16a1705014b0" />
+
+
+
+
 
 ## Quick links
 
